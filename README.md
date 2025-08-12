@@ -1,2 +1,2 @@
 # applista
-Minha LIsta Pessoal
+Minha Lista Pessoal
